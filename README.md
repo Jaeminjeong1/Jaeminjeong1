@@ -21,15 +21,8 @@
 ### 🏫 Activity
 
 한양대학교 정보시스템학과 (2021.03 ~ )<br>
-데이터분석 연합동아리 DF (2025.01 ~ 2025.09) 
-
----
-
-### Projects
-
-| 프로젝트 | 설명 |
-|---------|------|
-| **[SafeOn](https://github.com/SWE-SafeOn/SWE-SafeOn)** | 암호화된 IoT 트래픽의 행동 패턴을 기반으로 이상을 감지하는 스마트홈 보안 프레임워크입니다.|
+데이터분석 연합동아리 DF (2025.01 ~ 2025.09) <br>
+우아한테크코스 8기 백엔드 (2026.02 ~ 2026.12)
 
 ---
 
@@ -50,7 +43,6 @@
 
 <div align="left">
   <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=Jaeminjeong1&show_icons=true&theme=react" alt="Jooeon's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=Jaeminjeong1&layout=compact&theme=react" alt="Jooeon's Top Langs" height="165"/>
 </div>
 
 ### 🚀 Tech Stack
@@ -74,4 +66,3 @@
 <div align="center">
     <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
 </div>
-# miracle
