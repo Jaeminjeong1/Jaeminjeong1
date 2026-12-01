@@ -38,13 +38,6 @@
 
 ---
 
-<!-- GitHub Status -->
-### 💻 Github Status 💻
-
-<div align="left">
-  <img src="https://github-readme-stats-rickstaa.vercel.app/api?username=Jaeminjeong1&show_icons=true&theme=react" alt="Jooeon's GitHub stats" height="165"/>
-</div>
-
 ### 🚀 Tech Stack
 
 #### 🛠 Backend  
